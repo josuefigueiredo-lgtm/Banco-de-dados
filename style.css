@@ -1,0 +1,88 @@
+body {
+        font-family: "Poppins", Arial, sans-serif;
+        background: linear-gradient(135deg, #0035a0, #0094ff);
+        padding: 30px;
+        color: #fff;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.15);
+        padding: 25px;
+        max-width: 750px;
+        margin: auto;
+        border-radius: 18px;
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+        animation: aparecer 0.7s ease;
+    }
+
+    @keyframes aparecer {
+        from { opacity: 0; transform: translateY(25px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 10px;
+        font-size: 28px;
+        text-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+
+    p {
+        font-size: 15px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    button {
+        margin: 8px 0;
+        padding: 12px;
+        width: 100%;
+        background: #ffffff;
+        border: none;
+        color: #003e7f;
+        font-weight: 600;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.25s;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    button:hover {
+        background: #d6eaff;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+    }
+
+    button:active {
+        transform: translateY(0);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    #resultado {
+        white-space: pre-wrap;
+        background: rgba(255,255,255,0.80);
+        color: #003e7f;
+        padding: 20px;
+        border-radius: 12px;
+        font-family: "Consolas", monospace;
+        margin-top: 25px;
+        box-shadow: inset 0 0 8px rgba(0,0,0,0.25);
+        max-height: 350px;
+        overflow-y: auto;
+    }
+
+    /* Scroll bonito */
+    #resultado::-webkit-scrollbar {
+        width: 10px;
+    }
+    #resultado::-webkit-scrollbar-track {
+        background: #e4f1ff;
+        border-radius: 6px;
+    }
+    #resultado::-webkit-scrollbar-thumb {
+        background: #007bff;
+        border-radius: 6px;
+    }
