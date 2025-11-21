@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>SQL Trainer - Filmes</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.8.0/sql-wasm.js"></script>
+
+ <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="card">
+    <h2>Banco de Dados do PetShop (SQLite) 🐶🐶🐶 <img src="IMG_20240727_165553.jpg"></h2>
+    <p><b>Desafios:</b> Cada botão contém um código errado que o aluno deve corrigir dentro do JavaScript.</p>
+
+    <button class="btn" onclick="desafio1()"> Liste todos os animais com seus respectivos tutores.</button>
+    <button class="btn" onclick="desafio2()">Liste todos os tutores e seus animais, incluindo tutores sem animais.</button>
+    <button class="btn" onclick="desafio3()">Liste todos os animais mesmo que não tenham tutor.</button>
+    <button class="btn" onclick="desafio4()">Liste os nomes dos tutores que possuem animais cadastrados.</button>
+    <button class="btn" onclick="desafio5()">Liste os tutores que NÃO possuem animais.</button>
+    <button class="btn" onclick="desafio6()">Liste os animais com idade maior que 3 anos junto do nome do tutor.</button>
+<button class="btn" onclick="desafio7()">Liste os animais cujo tutor mora na rua “Rua A, 123”.</button>
+<!-- <button class="btn" onclick="desafio8()">Liste os tutores e a quantidade de animais que possuem.</button>
+<button class="btn" onclick="desafio9()">Liste apenas os tutores que possuem mais de 1 animal.</button> -->
+<button class="btn" onclick="desafio10()">Liste o nome do tutor, o nome do animal e a idade do animal.</button>
+<button class="btn" onclick="desafio11()">Liste os tutores cujo nome começa com a letra “A” e seus animais.</button>
+<button class="btn" onclick="desafio12()">Liste todos os animais ordenados pelo nome do tutor.</button>
+<button class="btn" onclick="desafio13()">Liste os tutores cujo telefone é diferente de ‘77999887766’, junto dos animais.</button>
+<button class="btn" onclick="desafio14()">Liste os animais que não possuem tutor (Tutor_CPF está NULL).</button>
+<!-- <button class="btn" onclick="desafio15()">Liste os tutores e seus animais, ordenados pelos tutores com mais animais.</button> -->
+
+
+    <h3>Resultado:</h3>
+    <div id="resultado"></div>
+</div>
+
+
+
+<script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jsSHA/3.2.0/sha256.js"></script>
+
+
+</body>
+</html>
