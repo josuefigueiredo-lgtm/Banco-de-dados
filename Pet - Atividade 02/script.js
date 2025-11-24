@@ -126,7 +126,7 @@ function executar(sqlAluno, hashCorreto) {
 function desafio1() {
 
     
-    const sql = ""
+    const sql = "select tutor.nome AS Tutor, animal.nome AS Animal from tutor inner join animal ON tutor.cpf = animal.Tutor_CPF;"
     executar(sql, gabaritos.desafio1);
 }
 function desafio2() {
